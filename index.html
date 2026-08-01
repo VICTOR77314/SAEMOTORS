@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SAE Motors — Automotriz de Confianza</title>
+<link rel="icon" type="image/jpeg" href="assets/logo.jpeg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Saira+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page-wrap">
+
+  <!-- ===== TOP NAV ===== -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#inicio" class="brand">
+        <img src="assets/logo.jpeg" alt="SAE Motors" class="brand-logo">
+        <span class="brand-name">SAE <span class="accent">MOTORS</span></span>
+      </a>
+      <nav class="nav" id="nav-desktop">
+        <a href="#vende">Vende tu auto</a>
+        <a href="#parte-pago">Parte de pago</a>
+        <a href="#confianza">Por qué confiar</a>
+        <a href="#nosotros">Sobre nosotros</a>
+        <a href="#ubicacion">Ubicación</a>
+        <a href="#contacto" class="nav-cta">Contacto</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-backdrop" id="mobile-backdrop"></div>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-head">
+      <div class="brand">
+        <img src="assets/logo.jpeg" alt="SAE Motors" class="brand-logo">
+        <span class="brand-name">SAE <span class="accent">MOTORS</span></span>
+      </div>
+      <span class="mobile-drawer-close" id="mobile-drawer-close">✕</span>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#vende">Vende tu auto</a>
+      <a href="#parte-pago">Parte de pago</a>
+      <a href="#confianza">Por qué confiar</a>
+      <a href="#nosotros">Sobre nosotros</a>
+      <a href="#ubicacion">Ubicación</a>
+    </nav>
+    <a href="#contacto" class="btn btn-accent btn-block mobile-drawer-cta">Contacto</a>
+  </div>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero-bg-slot">
+      <video class="hero-video active" id="hero-video-1" src="assets/hero-video/hero-1.mp4" muted playsinline autoplay></video>
+      <video class="hero-video" id="hero-video-2" src="assets/hero-video/hero-2.mp4" muted playsinline></video>
+    </div>
+    <div class="hero-gradient"></div>
+    <div class="hero-inner">
+      <div class="hero-content">
+        <h1>TU PRÓXIMO AUTO<br><span class="accent">TE ESTÁ ESPERANDO</span></h1>
+        <p>Autos usados revisados y con recomendaciones honestas. Acá no te vendemos cualquier cosa: queremos que vuelvas y que le cuentes a tu familia.</p>
+        <div class="hero-actions">
+          <a href="#catalogo" class="btn btn-accent">Ver autos disponibles</a>
+          <a href="#vende" class="btn btn-ghost">Vende tu auto</a>
+        </div>
+        <div class="hero-stats">
+          <div><div class="stat-num">+10</div><div class="stat-label">años en el rubro</div></div>
+          <div><div class="stat-num">100%</div><div class="stat-label">clientes felices</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CATÁLOGO ===== -->
+  <section id="catalogo" class="section section-light">
+    <div class="section-inner">
+      <div class="section-head-row">
+        <div>
+          <span class="eyebrow">Catálogo</span>
+          <h2>AUTOS DESTACADOS</h2>
+        </div>
+        <p class="section-head-note">Cada uno revisado por nosotros. ¿Te tinca alguno? Escríbenos y te lo mostramos sin compromiso.</p>
+      </div>
+      <div class="car-filters">
+        <div class="field">
+          <label>Tipo de vehículo</label>
+          <select id="filter-type">
+            <option value="todos">Todos los tipos</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Ordenar por</label>
+          <select id="filter-sort">
+            <option value="default">Recomendados</option>
+            <option value="name-asc">Nombre: A → Z</option>
+            <option value="name-desc">Nombre: Z → A</option>
+            <option value="price-asc">Precio: menor a mayor</option>
+            <option value="price-desc">Precio: mayor a menor</option>
+          </select>
+        </div>
+      </div>
+      <div class="car-grid" id="car-grid"></div>
+      <p class="car-empty" id="car-empty" hidden>No hay autos de este tipo en el catálogo por ahora.</p>
+      <p class="catalogo-footnote">¿No ves lo que buscas? <a href="#contacto">Cuéntanos qué andas necesitando</a> y te lo conseguimos.</p>
+    </div>
+  </section>
+
+  <!-- ===== VENDE TU AUTO ===== -->
+  <section id="vende" class="section section-white">
+    <div class="section-inner two-col">
+      <div>
+        <span class="eyebrow">Servicio</span>
+        <h2>¡VENDE TU VEHÍCULO<br>CON NOSOTROS!</h2>
+        <p class="lead">Nos encargamos de todo el vaivén: publicamos, mostramos, filtramos curiosos y cerramos la venta. Tú te ahorras el estrés y las visitas raras a tu casa.</p>
+        <div class="checklist">
+          <div class="check-item"><span class="check-mark">✓</span><div><b>Tasación justa y al tiro</b><div class="check-desc">Te decimos cuánto vale de verdad, sin humo.</div></div></div>
+          <div class="check-item"><span class="check-mark">✓</span><div><b>Transferencia incluida</b><div class="check-desc">Nosotros vemos los papeles, tú no te complicas.</div></div></div>
+          <div class="check-item"><span class="check-mark">✓</span><div><b>Pago seguro y rápido</b><div class="check-desc">Nada de cheques que rebotan ni promesas.</div></div></div>
+        </div>
+        <a href="#contacto" class="btn btn-dark">Quiero vender mi auto</a>
+      </div>
+      <div class="photo-frame ratio-4-5"><img class="photo-slot" src="assets/vende-tu-auto.jpg" alt="Cliente recibiendo las llaves de su vehículo tras cerrar la venta"></div>
+    </div>
+  </section>
+
+  <!-- ===== PARTE DE PAGO ===== -->
+  <section id="parte-pago" class="section section-dark parte-pago">
+    <div class="glow"></div>
+    <div class="section-inner two-col reverse">
+      <div class="photo-frame ratio-4-3"><img class="photo-slot" src="assets/parte-pago.png" alt="Cliente feliz recibiendo las llaves de su auto nuevo"></div>
+      <div>
+        <span class="eyebrow">Financiamiento</span>
+        <h2 class="light">¿NO TE ALCANZAN LAS LUKAS?</h2>
+        <p class="highlight-line">¡Recibimos tu auto en parte de pago!</p>
+        <p class="lead lead-dark">Tráete tu auto actual, lo tasamos altiro y lo descontamos del que te quieres llevar. Pagas la diferencia y cambias de auto sin descapitalizarte.</p>
+        <div class="steps">
+          <div class="step-card"><div class="step-num">1</div><div class="step-title">Tasamos tu auto</div><div class="step-desc">Gratis y sin compromiso</div></div>
+          <div class="step-card"><div class="step-num">2</div><div class="step-title">Eliges tu nuevo auto</div><div class="step-desc">Del catálogo o pedido</div></div>
+          <div class="step-card"><div class="step-num">3</div><div class="step-title">Pagas la diferencia</div><div class="step-desc">Y te vas manejando</div></div>
+        </div>
+        <a href="#contacto" class="btn btn-accent">Tasar mi auto gratis</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POR QUÉ CONFIAR ===== -->
+  <section id="confianza" class="section section-light">
+    <div class="section-inner-narrow center">
+      <span class="eyebrow">Confianza</span>
+      <h2>¿POR QUÉ CONFIAR EN NOSOTROS?</h2>
+      <p class="lead center-text">Cada cliente que llega a SAE Motors se va con un auto y una sonrisa. Nuestras recomendaciones son honestas: no te vamos a vender algo malo, porque queremos que vuelvas.</p>
+    </div>
+    <div class="trust-grid" id="trust-grid"></div>
+    <div class="quote-box">
+      <div class="quote-mark">&ldquo;</div>
+      <p class="quote-text">Nuestros clientes hablan por nosotros. Más de 10 años en el rubro y una sola forma de trabajar: de frente y con la verdad.</p>
+      <div class="quote-author">— Equipo SAE Motors</div>
+    </div>
+  </section>
+
+  <!-- ===== SOBRE NOSOTROS ===== -->
+  <section id="nosotros" class="section section-white">
+    <div class="section-inner two-col">
+      <div class="photo-frame ratio-1-1"><img class="photo-slot" src="assets/sobre-nosotros.jpg" alt="Equipo de SAE Motors asesorando a un cliente en el local"></div>
+      <div>
+        <span class="eyebrow">Sobre nosotros</span>
+        <h2>MÁS DE 10 AÑOS<br>SOBRE RUEDAS</h2>
+        <p class="lead">Somos una automotriz revendedora de autos usados con más de 10 años de camino recorrido. En todo este tiempo aprendimos que el mejor negocio es el cliente contento: por eso trabajamos derecho, revisamos cada auto y decimos las cosas como son.</p>
+        <p class="lead">Nuestros clientes hablan por nosotros. Somos 100% confiables, y eso no lo decimos nosotros: lo dice la gente que vuelve y nos recomienda.</p>
+        <div class="hero-stats nosotros-stats">
+          <div><div class="stat-num stat-num-light">+10</div><div class="stat-label-dark">años de experiencia</div></div>
+          <div><div class="stat-num stat-num-light">100%</div><div class="stat-label-dark">confiables</div></div>
+          <div><div class="stat-num stat-num-light">★★★★★</div><div class="stat-label-dark">nos recomiendan</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== UBICACIÓN ===== -->
+  <section id="ubicacion" class="section section-light">
+    <div class="section-inner">
+      <div class="section-inner-narrow center no-max">
+        <span class="eyebrow">Ubicación</span>
+        <h2>VEN A VERNOS AL LOCAL</h2>
+        <p class="lead center-text small-note">Pásate cuando quieras, tómate un café y mira los autos con calma. Sin presión de venta.</p>
+      </div>
+      <div class="location-grid">
+        <div class="location-card">
+          <div class="location-item"><span class="location-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2C7.9 2 4.5 5.4 4.5 9.5c0 5.8 6.6 11.6 6.9 11.9.3.3.9.3 1.2 0 .3-.3 6.9-6.1 6.9-11.9C19.5 5.4 16.1 2 12 2Zm0 10.3a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6Z"/></svg></span><div><div class="location-label">Dirección</div><div class="location-value">Santa Teresa 1124<br>Temuco, Chile</div></div></div>
+          <div class="location-item"><span class="location-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 10.4-4.2 2.5-.8-1.3 3.5-2.1V6.5h1.5v5.9Z"/></svg></span><div><div class="location-label">Horario</div><div class="location-value">Lun a Vie · 09:30 – 19:00<br>Sábado · 10:00 – 15:00</div></div></div>
+          <div class="location-item"><span class="location-icon"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .8-.2 1.1L6.6 10.8Z"/></svg></span><div><div class="location-label">Teléfono</div><a href="tel:+56900000000" class="location-phone">+56 9 0000 0000</a></div></div>
+          <a href="https://www.google.com/maps/search/?api=1&query=Santa+Teresa+1124%2C+Temuco" target="_blank" class="btn btn-dark btn-block">Cómo llegar</a>
+        </div>
+        <div class="map-frame">
+          <img class="photo-slot" src="assets/mapa-ubicacion.png" alt="Mapa de ubicación en Santa Teresa 1124, Temuco">
+          <div class="map-pin"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor"><path d="M12 2C7.9 2 4.5 5.4 4.5 9.5c0 5.8 6.6 11.6 6.9 11.9.3.3.9.3 1.2 0 .3-.3 6.9-6.1 6.9-11.9C19.5 5.4 16.1 2 12 2Zm0 10.3a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6Z"/></svg> SAE Motors</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto" class="section section-dark">
+    <div class="section-inner two-col align-start">
+      <div>
+        <span class="eyebrow">Contacto</span>
+        <h2 class="light">HABLEMOS DE<br>TU PRÓXIMO AUTO</h2>
+        <p class="lead lead-dark">Escríbenos por el medio que más te acomode. Te respondemos al tiro, en serio.</p>
+        <div class="contact-links">
+          <a href="#" target="_blank" class="contact-link contact-link-wa wa-link">
+            <span class="contact-icon wa-icon-badge">
+              <svg viewBox="0 0 32 32" width="20" height="20" fill="#fff"><path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.31.646 4.47 1.77 6.31L4 29l7.87-1.74A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3Zm0 21.6a9.55 9.55 0 0 1-4.87-1.33l-.35-.21-4.67 1.03 1.05-4.55-.23-.37A9.56 9.56 0 1 1 25.56 15a9.58 9.58 0 0 1-9.556 9.6Zm5.24-7.13c-.29-.14-1.7-.84-1.96-.93-.26-.1-.45-.14-.64.14-.19.29-.74.93-.9 1.12-.17.19-.33.21-.62.07-.29-.14-1.22-.45-2.32-1.43-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.33.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.64-1.55-.88-2.12-.23-.56-.47-.48-.64-.49-.17-.01-.36-.01-.55-.01-.19 0-.5.07-.76.36-.26.29-1 1-1 2.42 0 1.43 1.02 2.81 1.17 3 .14.19 2 3.06 4.86 4.29.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.69 1.94-1.37.24-.67.24-1.24.17-1.37-.07-.12-.26-.19-.55-.33Z"/></svg>
+            </span>
+            <div><div class="contact-title">WhatsApp</div><div class="contact-sub">La forma más rápida · +56 9 0000 0000</div></div>
+          </a>
+          <a href="tel:+56900000000" class="contact-link">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.8-.4 1.1-.2 1.2.4 2.4.6 3.7.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.7.1.3 0 .8-.2 1.1L6.6 10.8Z"/></svg></span>
+            <div><div class="contact-title">Llámanos</div><div class="contact-sub">+56 9 0000 0000</div></div>
+          </a>
+          <a href="#ubicacion" class="contact-link">
+            <span class="contact-icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M12 2C7.9 2 4.5 5.4 4.5 9.5c0 5.8 6.6 11.6 6.9 11.9.3.3.9.3 1.2 0 .3-.3 6.9-6.1 6.9-11.9C19.5 5.4 16.1 2 12 2Zm0 10.3a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6Z"/></svg></span>
+            <div><div class="contact-title">Visítanos</div><div class="contact-sub">Santa Teresa 1124, Temuco</div></div>
+          </a>
+        </div>
+      </div>
+      <div class="form-card">
+        <div id="form-sent" hidden>
+          <div class="sent-state">
+            <div class="sent-emoji">🎉</div>
+            <h3>¡Mensaje enviado!</h3>
+            <p>Gracias <span id="sent-name"></span>, te contactamos al tiro. 🚗</p>
+          </div>
+        </div>
+        <div id="form-not-sent">
+          <h3 class="form-title">Déjanos tus datos</h3>
+          <p class="form-sub">Y cuéntanos qué andas buscando.</p>
+          <form id="contact-form">
+            <div class="field">
+              <label>Nombre</label>
+              <input type="text" id="field-name" placeholder="Tu nombre">
+            </div>
+            <div class="field-row">
+              <div class="field">
+                <label>Teléfono</label>
+                <input type="text" id="field-phone" placeholder="+56 9 ...">
+              </div>
+              <div class="field">
+                <label>¿Qué necesitas?</label>
+                <select id="field-topic">
+                  <option>Comprar un auto</option>
+                  <option>Vender mi auto</option>
+                  <option>Parte de pago</option>
+                  <option>Otra consulta</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label>Mensaje</label>
+              <textarea id="field-message" rows="3" placeholder="Cuéntanos..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent btn-block">Enviar mensaje</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo-row">
+          <img src="assets/logo.jpeg" alt="SAE Motors" class="footer-logo">
+          <span class="brand-name">SAE <span class="accent">MOTORS</span></span>
+        </div>
+        <p class="footer-desc">Automotriz revendedora de autos usados. Más de 10 años vendiendo confianza, no solo autos.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <div class="footer-col-title">Secciones</div>
+          <div class="footer-links">
+            <a href="#catalogo">Catálogo</a>
+            <a href="#vende">Vende tu auto</a>
+            <a href="#parte-pago">Parte de pago</a>
+            <a href="#confianza">Por qué confiar</a>
+          </div>
+        </div>
+        <div>
+          <div class="footer-col-title">Contacto</div>
+          <div class="footer-links">
+            <a href="#nosotros">Sobre nosotros</a>
+            <a href="#ubicacion">Ubicación</a>
+            <a href="tel:+56900000000">+56 9 0000 0000</a>
+            <a href="#" target="_blank" class="wa-link">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 SAE Motors. Todos los derechos reservados.</span>
+      <span>Hecho con ganas de que manejes tranquilo.</span>
+    </div>
+  </footer>
+
+</div>
+
+<!-- ===== WHATSAPP FLOTANTE ===== -->
+<div class="wa-widget">
+  <div class="wa-chat" id="wa-chat" hidden>
+    <div class="wa-chat-header">
+      <img src="assets/logo.jpeg" alt="SAE Motors" class="wa-chat-avatar">
+      <div class="wa-chat-headtext">
+        <span class="wa-chat-name">SAE Motors</span>
+        <span class="wa-chat-status">Normalmente responde en minutos</span>
+      </div>
+      <span class="wa-chat-close" id="wa-chat-close">✕</span>
+    </div>
+    <div class="wa-chat-body" id="wa-chat-body"></div>
+    <div class="wa-chat-footer">
+      <span class="wa-quick-reply" id="wa-quick-reply">Hola, estoy interesado en un Vehículo</span>
+    </div>
+  </div>
+  <button class="wa-fab" id="wa-fab" aria-label="Abrir chat de WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16.004 3C9.377 3 4 8.373 4 15c0 2.31.646 4.47 1.77 6.31L4 29l7.87-1.74A11.94 11.94 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3Zm0 21.6a9.55 9.55 0 0 1-4.87-1.33l-.35-.21-4.67 1.03 1.05-4.55-.23-.37A9.56 9.56 0 1 1 25.56 15a9.58 9.58 0 0 1-9.556 9.6Zm5.24-7.13c-.29-.14-1.7-.84-1.96-.93-.26-.1-.45-.14-.64.14-.19.29-.74.93-.9 1.12-.17.19-.33.21-.62.07-.29-.14-1.22-.45-2.32-1.43-.86-.77-1.44-1.71-1.61-2-.17-.29-.02-.45.13-.6.13-.13.29-.33.43-.5.14-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.14-.64-1.55-.88-2.12-.23-.56-.47-.48-.64-.49-.17-.01-.36-.01-.55-.01-.19 0-.5.07-.76.36-.26.29-1 1-1 2.42 0 1.43 1.02 2.81 1.17 3 .14.19 2 3.06 4.86 4.29.68.29 1.21.47 1.62.6.68.22 1.3.19 1.79.11.55-.08 1.7-.69 1.94-1.37.24-.67.24-1.24.17-1.37-.07-.12-.26-.19-.55-.33Z"/></svg>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

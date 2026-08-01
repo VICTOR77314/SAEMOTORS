@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+
+# Videos 4K originales sin comprimir (72MB, no se usan en el sitio;
+# las versiones comprimidas están en assets/hero-video/). Se quedan solo en local.
+assets/videos H1/
